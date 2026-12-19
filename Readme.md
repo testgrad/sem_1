@@ -27,20 +27,7 @@ git commit -m "Solve problem 1"
 git push -u origin u_username/solution_sem_1
 ```
 
-Перейдите в свой форк на GitHub и нажмите **Compare & pull request**.
-
-Убедитесь, что выбраны правильные ветки
-
-- **Base repository** — исходный репозиторий преподавателя
-- **Base** — `master`.
-- **Head repository** — ваш форк.
-- **Compare** — `u_username/solution_sem_1`.
-
-Название Pull Request должно соответствовать формату:
-
-`[SEM_1] username`
-
-После этого нажмите **Create pull request**.
+Перейдите в свой форк на GitHub и нажмите **Compare & pull request**. Убедитесь, что выбраны правильные ветки. Название Pull Request должно соответствовать формату: `[SEM_1] username` после этого нажмите **Create pull request**
 
 > [!IMPORTANT]
 > Создавать новый Pull Request для исправления ошибок не нужно.
