@@ -3,11 +3,48 @@
 
 ## Как работать с репозиторием ?
 
-![](img/image.png)
+Склонируйте свой `Fork`. Замените `username` на ваш в github
 
-Необходимо создать `Fork` репозитория и после этого создать новую ветку такого формата `u_username/solution_sem_1`
+```bash
+git clone https://github.com/username/sem_1_test.git
+cd sem_1_test
+```
 
-![](img/image_1.png)
+Далее создайте новую ветку в формате `u_username/solution_sem_1`:
+
+```bash
+git switch -c u_username/solution_sem_1
+```
+
+Например, если ваш логин `golkity`:
+
+```bash
+git switch -c u_golkity/solution_sem_1
+```
+
+После решения задачи, отправте решение в репозиторий
+
+```bash
+git add problems_1/solution.py
+git commit -m "Solve problem 1"
+git push -u origin u_username/solution_sem_1
+```
+
+Перейдите в свой форк на GitHub и нажмите **Compare & pull request**.
+
+Убедитесь, что выбраны правильные ветки
+
+- **Base repository** — исходный репозиторий преподавателя
+- **Base** — `master`.
+- **Head repository** — ваш форк.
+- **Compare** — `u_username/solution_sem_1`.
+
+Название Pull Request должно соответствовать формату:
+
+`[SEM_1] username`
+
+После этого нажмите **Create pull request**.
+
 
 
 ## Задание 1. Карточка ученика
